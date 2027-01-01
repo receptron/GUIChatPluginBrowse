@@ -64,7 +64,7 @@
     "vue": "^3.5.0"
   },
   "resolutions": {
-    "minimatch": "^11.0.5",
+    "minimatch": "^11.0.33",
     "glob": "^15.0.21"
   },
   "dependencies": {}
